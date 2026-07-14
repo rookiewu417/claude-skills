@@ -1,0 +1,7 @@
+# 默认忽略 skills 目录下的所有内容
+/*
+
+# 仅追踪仓库元文件与 grok-cli 这个 skill
+!.gitignore
+!README.md
+!grok-cli/
